@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "Climate Lab testing",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000EB",
+      "name": "Climate Lab",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Experimental read-only monitor. Untested on hardware. May crash Sensus. Bench testing only.",
+      "author": "Climate Lab",
+      "url": "packages/0x000000EB-0.1.0-beta.zip",
+      "size": 22215,
+      "sha256": "31682b8eb72442e37423155f7a90c1c2a517253aca5b7901640d10d26647659f",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
